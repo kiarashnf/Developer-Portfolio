@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiarash — FiveM Developer, Web Designer</title>
+<meta name="description" content="Kiarash — fullstack FiveM developer, web designer and chatbot maker. Server systems, NUI interfaces and security for roleplay servers.">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="color-scheme" content="dark light">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; manifest-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+<script src="js/theme.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="ui" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h4"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7zM12 12l9-5M12 12v10M12 12L3 7"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="dc" viewBox="0 0 24 24"><path d="M6 6c3-1.5 9-1.5 12 0l2 11c-2 1.5-4 2-6 2l-1-2h-2l-1 2c-2 0-4-.5-6-2zM9.5 12h.01M14.5 12h.01"/></symbol>
+<symbol id="tg" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4zM9 13l8-6"/></symbol>
+<symbol id="fr" viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4zM8 9h8M8 12h5"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="k-js" viewBox="0 0 24 24"><rect width="24" height="24" rx="2" fill="#F7DF1E"/><text x="22" y="21" text-anchor="end" font-family="Inter,sans-serif" font-weight="800" font-size="11" fill="#111">JS</text></symbol>
+<symbol id="k-html" viewBox="0 0 24 24"><path d="M3 2h18l-1.6 17.5L12 22l-7.4-2.5z" fill="#E44D26"/><path d="M12 20.4l5.9-1.6L19.2 4H12z" fill="#F16529"/><text x="12" y="16" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10" fill="#fff">5</text></symbol>
+<symbol id="k-css" viewBox="0 0 24 24"><path d="M3 2h18l-1.6 17.5L12 22l-7.4-2.5z" fill="#1572B6"/><path d="M12 20.4l5.9-1.6L19.2 4H12z" fill="#33A9DC"/><text x="12" y="16" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10" fill="#fff">3</text></symbol>
+<symbol id="k-py" viewBox="0 0 24 24"><g id="pyh"><path d="M12 2C7.2 2 7 4.1 7 4.1V7h5.2v1H5S2 8 2 12.6s2.6 4.6 2.6 4.6H6v-2.5s-.1-2.6 2.6-2.6h5s2.2 0 2.2-2.1V4.4S16.3 2 12 2z" fill="#3776AB"/><circle cx="9.3" cy="4.8" r=".85" fill="#fff"/></g><g transform="rotate(180 12 12)"><path d="M12 2C7.2 2 7 4.1 7 4.1V7h5.2v1H5S2 8 2 12.6s2.6 4.6 2.6 4.6H6v-2.5s-.1-2.6 2.6-2.6h5s2.2 0 2.2-2.1V4.4S16.3 2 12 2z" fill="#FFD43B"/><circle cx="9.3" cy="4.8" r=".85" fill="#fff"/></g></symbol>
+<symbol id="k-lua" viewBox="0 0 24 24"><circle cx="11.5" cy="12.5" r="8.6" fill="#00007F" stroke="rgba(255,255,255,.3)"/><circle cx="19" cy="5" r="3.3" fill="#00007F" class="lua-gap" stroke-width="1.6"/><path d="M4.6 10c2.6-2.4 7-2.7 10-.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="k-fm" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#F26B21"/><text x="12" y="16.2" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="10.5" fill="#fff">5M</text></symbol>
+<symbol id="k-vmp" viewBox="0 0 24 24"><rect x=".5" y=".5" width="23" height="23" rx="6" fill="#1b1b1b" stroke="#666"/><text x="12" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="7.6" fill="#fff">VMP</text></symbol>
+<symbol id="k-nui" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 9h19M6 6.5h.01M9 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8 14l-2 1.5L8 17M16 14l2 1.5-2 1.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="k-sql" viewBox="0 0 24 24"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3v12c0 1.7-3.6 3-8 3s-8-1.3-8-3z" fill="#4479A1"/><ellipse cx="12" cy="6" rx="8" ry="3" fill="#5B97C4"/><text x="12" y="16.5" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="6.5" fill="#fff">SQL</text></symbol>
+<symbol id="k-next" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><text x="12" y="16.4" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="12.5" class="next-n">N</text></symbol>
+<symbol id="k-ux" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M9 9v12" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="15.5" cy="15" r="2" fill="currentColor"/></symbol>
+<symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9S14.500 18.500 12 21c-2.500-2.500-3.500-5.500-3.500-9S9.500 5.500 12 3z"/></symbol>
+<symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.500 16.500h5"/><circle cx="12" cy="3.500" r="1"/></symbol>
+<symbol id="users" viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 20v-1.5a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path d="M5 16l1.5-5.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 16M3 16h18v3H3zM7 19v1.5M17 19v1.5M7.5 13h.01M16.5 13h.01"/></symbol>
+<symbol id="gauge" viewBox="0 0 24 24"><path d="M12 14l4-4M4.5 18a9 9 0 1 1 15 0"/></symbol>
+</defs></svg>
+<div id="bar"></div>
+<nav><a class="logo" href="#top">KIA<span class="dot">.</span></a>
+<div class="links"><a href="#about" data-t="n_about">About</a><a href="#work" data-t="n_work">Work</a><a href="#skills" data-t="n_services">Services</a><a href="#contact" data-t="n_contact">Contact</a>
+<button class="th lg" id="lg">فارسی</button><button class="th" id="th" aria-label="Theme"><svg class="i"><use href="#sun"/></svg></button><button class="th mb" id="mb" aria-label="Menu" aria-controls="mn" aria-expanded="false"><svg class="i"><path d="M4 8h16M4 16h16"/></svg></button></div></nav>
+<div class="mn" id="mn"><a href="#about" data-t="n_about">About</a><a href="#work" data-t="n_work">Work</a><a href="#skills" data-t="n_services">Services</a><a href="#contact" data-t="n_contact">Contact</a></div>
+
+<header id="top">
+<canvas id="gl"></canvas>
+<div class="pl"><div class="o b"><div class="r"></div></div><div class="o"><div class="r"></div></div><div class="sph"></div></div>
+
+<div class="hero" id="hero"><h1 id="name" aria-label="Kiarash">Kiarash</h1><p class="role" data-t="h_role">Fullstack FiveM Developer · Web Designer · Chatbot Maker</p><p class="sub" data-t="h_sub">Server scripts, NUI interfaces, websites and chatbots.</p><div class="cta"><a class="btn f" href="#work" data-t="h_cta1">View work</a><a class="btn" href="#contact" data-t="h_cta2">Contact</a></div></div>
+<div class="scroll"></div>
+</header>
+
+<div class="stack" id="stack"><div class="sh"><h2 class="rv" data-t="st_h">Stack</h2></div><div class="row"><div id="r1"></div></div><div class="row rev"><div id="r2"></div></div></div>
+
+<section id="about"><div class="abg"><div><h2 class="rv" data-t="a_h">About</h2><p class="ab rv" data-t="a_p">I’m Kiarash. I build FiveM and VMP server scripts and the interfaces players see, design websites and make chatbots.</p></div><div class="orb rv"><svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="144" fill="none" stroke="currentColor" opacity=".12"/><g class="sp1"><circle cx="150" cy="150" r="122" fill="none" stroke="currentColor" opacity=".25" stroke-dasharray="2 6"/><circle cx="150" cy="28" r="4.5" fill="currentColor"/></g><g class="sp2"><circle cx="150" cy="150" r="98" fill="none" stroke="currentColor" opacity=".35"/><circle cx="248" cy="150" r="3.5" fill="currentColor"/><circle cx="52" cy="150" r="2.5" fill="currentColor" opacity=".6"/></g><circle cx="150" cy="150" r="72" fill="none" stroke="currentColor" opacity=".5"/></svg><div class="pfp" role="img" aria-label="Kiarash"></div></div></div></section>
+
+<section id="work">
+<h2 class="rv" data-t="w_h">Work</h2>
+<div class="flt rv" id="flt"><button class="on" data-f="*" data-t="fl_all">All</button><button data-f="f">FiveM</button><button data-f="w" data-t="fl_w">Web</button><button data-f="b" data-t="fl_b">Chatbots</button></div>
+<div class="grid">
+
+<article class="card rv" data-c="f"><img class="art" src="assets/img/guard.jpg" data-full="assets/img/guard-full.jpg" width="1000" height="600" alt="Kia-Guard detection and evidence console" loading="lazy" decoding="async"><div class="body"><h3><svg class="i"><use href="#shield"/></svg>Kia-Guard</h3><div class="chips"><i class="mono">Lua</i><i class="mono">NUI</i><i class="mono">Security</i></div></div></article>
+
+<article class="card rv" data-c="f"><img class="art" src="assets/img/nf-menu.jpg" width="1100" height="619" alt="NF Menu interface" loading="lazy" decoding="async"><div class="body"><h3><svg class="i"><use href="#bolt"/></svg>NF Menu</h3><div class="chips"><i class="mono">NF Team</i><i class="mono">NUI</i><i class="mono">UI/UX</i></div></div></article>
+
+<article class="card rv" data-c="f"><img class="art" src="assets/img/hud.jpg" data-full="assets/img/hud-full.jpg" width="1000" height="600" alt="Kia-HUD in-game interface" loading="lazy" decoding="async"><div class="body"><h3><svg class="i"><use href="#gauge"/></svg>Kia-HUD</h3><div class="chips"><i class="mono">NUI</i><i class="mono">JS</i><i class="mono">CSS</i></div></div></article>
+
+<article class="card rv" data-c="f"><svg class="art" viewBox="0 0 300 180"><path class="m" d="M28 44l62-14 70 12 58-10 54 18v92l-54 10-60-12-70 14-60-14z"/><path class="s" d="M96 62l52-8 36 24-8 46-54 10-32-28z"/><path class="m" d="M140 88L70 112M140 88L214 66M140 88L230 120"/><circle class="fl pulse" cx="140" cy="88" r="6"/><g class="fm"><circle cx="70" cy="112" r="4"/><circle cx="214" cy="66" r="4"/><circle cx="230" cy="120" r="4"/></g></svg><div class="body"><h3><svg class="i"><use href="#users"/></svg>Kia-Gangs</h3><div class="chips"><i class="mono">Lua</i><i class="mono">SQL</i><i class="mono">NUI</i></div></div></article>
+
+<article class="card rv" data-c="f"><svg class="art" viewBox="0 0 300 180"><rect class="s" x="30" y="24" width="240" height="132" rx="14"/><g class="s"><rect x="48" y="42" width="40" height="40" rx="10"/><rect x="98" y="42" width="40" height="40" rx="10"/><rect x="148" y="42" width="40" height="40" rx="10"/></g><rect class="fl fl3" x="108" y="52" width="20" height="20" rx="5"/><path class="m" d="M48 112h140M48 128h96"/><path class="m" d="M204 104a28 28 0 1 1 48 0"/><path class="s" d="M228 92l12-14"/><circle class="fl pulse" cx="228" cy="92" r="3"/></svg><div class="body"><h3><svg class="i"><use href="#car"/></svg>Kia-Carplay</h3><div class="chips"><i class="mono">Lua</i><i class="mono">NUI</i></div></div></article>
+
+<article class="card rv" data-c="b"><svg class="art" viewBox="0 0 300 180"><rect class="s" x="24" y="22" width="252" height="136" rx="8"/><path class="m" d="M86 22v136"/><g class="fm"><rect x="36" y="38" width="38" height="5"/><rect x="36" y="54" width="30" height="5"/><rect x="36" y="70" width="34" height="5"/></g><circle class="s" cx="106" cy="48" r="8"/><g class="fm"><rect x="122" y="42" width="90" height="5"/><rect x="122" y="53" width="60" height="5"/></g><circle class="fl" cx="106" cy="92" r="8"/><g class="fm"><rect x="122" y="86" width="110" height="5"/><rect x="122" y="97" width="80" height="5"/></g><rect class="s" x="98" y="130" width="166" height="16" rx="8"/><path class="s" d="M110 141l4-9"/><rect class="fl pulse" x="122" y="134" width="2" height="8"/></svg><div class="body"><h3><svg class="i"><use href="#dc"/></svg>Kia-Discord</h3><div class="chips"><i class="mono">Discord</i><i class="mono">Bot</i></div></div></article>
+
+<article class="card rv" data-c="w"><svg class="art" viewBox="0 0 300 180"><rect class="s" x="24" y="22" width="252" height="136" rx="6"/><path class="m" d="M24 42h252"/><circle class="fm" cx="36" cy="32" r="3"/><circle class="fm" cx="48" cy="32" r="3"/><circle class="fm" cx="60" cy="32" r="3"/><rect class="fl" x="40" y="58" width="96" height="8"/><g class="fm"><rect x="40" y="74" width="130" height="5"/><rect x="40" y="86" width="104" height="5"/></g><rect class="s" x="40" y="102" width="50" height="16" rx="8"/><rect class="s" x="160" y="58" width="100" height="60" rx="4"/><g class="m"><rect x="40" y="128" width="64" height="22"/><rect x="118" y="128" width="64" height="22"/><rect x="196" y="128" width="64" height="22"/></g><path class="s fl3" d="M226 100l16 8-7 2-3 7z"/></svg><div class="body"><h3><svg class="i"><use href="#web"/></svg><span data-t="p7">Web Design</span></h3><div class="chips"><i class="mono">HTML</i><i class="mono">CSS</i><i class="mono">JS</i><i class="mono">Next.js</i></div></div></article>
+
+<article class="card rv" data-c="b"><img class="art" src="assets/img/chatbot.jpg" data-full="assets/img/chatbot-full.jpg" width="1000" height="600" alt="Persian voice assistant chatbot interface" loading="lazy" decoding="async"><div class="body"><h3><svg class="i"><use href="#bot"/></svg><span data-t="p8">Chatbots</span></h3><div class="chips"><i class="mono">LLM</i><i class="mono">Voice</i><i class="mono">FA · EN</i></div></div></article>
+
+</div>
+</section>
+
+<section id="skills">
+<h2 class="rv" data-t="s_h">Services</h2>
+<div class="skills">
+<div class="sk"><div class="ic"><svg class="i"><use href="#code"/></svg></div><h3 data-t="s1t">Scripting</h3><p data-t="s1p">Lua and JavaScript resources for FiveM and VMP.</p></div>
+<div class="sk"><div class="ic"><svg class="i"><use href="#ui"/></svg></div><h3 data-t="s2t">NUI / UI-UX</h3><p data-t="s2p">HUDs, panels and menus in plain HTML, CSS and JS.</p></div>
+<div class="sk"><div class="ic"><svg class="i"><use href="#shield"/></svg></div><h3 data-t="s3t">Security</h3><p data-t="s3p">Event guards, hidden webhooks and dump protection.</p></div>
+<div class="sk"><div class="ic"><svg class="i"><use href="#bolt"/></svg></div><h3 data-t="s4t">Fullstack</h3><p data-t="s4p">Server logic, tools and web pages.</p></div>
+<div class="sk"><div class="ic"><svg class="i"><use href="#web"/></svg></div><h3 data-t="s5t">Web design</h3><p data-t="s5p">Responsive websites, from layout to launch.</p></div>
+<div class="sk"><div class="ic"><svg class="i"><use href="#bot"/></svg></div><h3 data-t="s6t">Chatbots</h3><p data-t="s6p">Custom AI and automation bots.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact"><h2 class="rv" data-t="c_h">Contact</h2><p class="ab rv" data-t="c_p">Message me on Discord or Telegram.</p>
+<div class="cl rv"><a class="btn f" href="https://discord.com/users/KiarashNF" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#dc"/></svg><span><span data-t="dc">Discord</span> · KiarashNF</span></a>
+<a class="btn" href="https://t.me/KiarasshNF" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#tg"/></svg><span><span data-t="tg">Telegram</span> · @KiarasshNF</span></a></div></section>
+<footer>
+<div class="ft">
+<div><div class="flg" role="img" aria-label="Kiarash"></div><p data-t="f_desc">FiveM developer, web designer and chatbot maker.</p></div>
+<div><h4 data-t="f_q">Quick links</h4><a href="#top" data-t="f_home">Home</a><a href="#about" data-t="n_about">About</a><a href="#work" data-t="n_work">Work</a><a href="#skills" data-t="n_services">Services</a><a href="#contact" data-t="n_contact">Contact</a></div>
+<div><h4 data-t="f_c">Contact</h4><a href="https://t.me/KiarasshNF" target="_blank" rel="noopener noreferrer"><svg class="i c-tg"><use href="#tg"/></svg><span data-t="tg">Telegram</span></a><a href="https://discord.com/users/KiarashNF" target="_blank" rel="noopener noreferrer"><svg class="i c-dc"><use href="#dc"/></svg><span data-t="dc">Discord</span></a><a href="https://forum.vmp.ir/kiarashnf" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#fr"/></svg><span data-t="fr">VMP Forum</span></a></div>
+<div class="br"><h4 data-t="f_b">Specialties</h4><div class="pill"><svg class="i"><use href="#shield"/></svg><span data-t="f_b1">Security-first code</span></div><div class="pill"><svg class="i"><use href="#ck"/></svg><span data-t="f_b2">Custom NUI interfaces</span></div></div>
+</div>
+<div class="fb"><a href="#top" data-t="f_top">Back to top</a><span data-t="f_copy">© 2026 Kiarash. All rights reserved.</span></div>
+</footer>
+
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image preview"><img alt=""></div>
+
+<script src="js/i18n.js" defer></script>
+<script src="js/space.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
